@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <title>Login & Register</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container"></div>
+<div id="forms">
+    <!-- Login Form -->
+    <form id="login-form" style="display: block;" onsubmit="Login(event)">
+        <h2>Login</h2>
+        
+        <input type="email" id="login-email" placeholder="Email" required autocomplete="email" />
+        <input type="password" id="login-password" placeholder="Password" required autocomplete="current-password" />
+        <button type="submit">Login</button>
+        <p>Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+    </form>
+
+    <!-- Signup Form -->
+     <form id="signup-form" style="display: none;" onsubmit="signUp(event)">
+  <h2>Sign Up</h2>
+  <input type="text" id="username" placeholder="Username" required autocomplete="username" />
+  <input type="email" id="signup-email" placeholder="Email" required autocomplete="email" />
+  <input type="password" id="signup-password" placeholder="Password" required autocomplete="new-password" />
+  <button type="submit">Sign Up</button>
+  <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+</form>
+
+    </div>
+
+<script>
+    document.getElementById('show-signup').onclick = function(e) {
+        e.preventDefault();
+        document.getElementById('login-form').style.display = 'none';
+        document.getElementById('signup-form').style.display = 'block';
+    };
+    document.getElementById('show-login').onclick = function(e) {
+        e.preventDefault();
+        document.getElementById('signup-form').style.display = 'none';
+        document.getElementById('login-form').style.display = 'block';
+    };
+</script>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

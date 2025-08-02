@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="todo.css">
+    <title>Todo App</title>
+</head>
+<body>
+    
+
+<!-- Todo App basic structure -->
+<div class="container">
+    <div id="welcome-user">Welcome, <span id="username-placeholder">User</span> 👋</div>
+    <div id="logout-button">
+        <button onclick="logout()">Logout</button>
+    <h1>Todo List</h1>
+        <input type="text" id="todo-input" placeholder="Add a new todo" required>
+        <button onclick="Addtodo()">Add Todo</button>
+        <button onclick="deleteAll()">Clear All Tasks</button>
+
+    <div id="todo-data">
+    <ul id="todo-list"></ul>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
